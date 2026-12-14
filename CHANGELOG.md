@@ -1,4 +1,14 @@
-﻿## [15.1.0.18]
+﻿## [15.1.0.27]
+
+**[BETA]**
+
+**Novidades**
+
+* [ODSML-37066](http://odoo.tecnospeed.local/odoo/project/40/tasks/37066) - Compatibilizando o componente CTe com a NT [2026.005 v1.00 - Simples Nacional](https://blog.tecnospeed.com.br/nt-2026-005-cte-simples-nacional/)
+* [ODSML-37061](http://odoo.tecnospeed.local/odoo/project/40/tasks/37061) - Compatibilizando o componente CTe com a NT [2026.004 v1.01](https://blog.tecnospeed.com.br/nt-rtc-2026-004-cte/)
+* [ODSML-37487](http://odoo.tecnospeed.local/odoo/project/40/tasks/37487) - Compatibilizando o componente CTe com a NT [2026.005](https://blog.tecnospeed.com.br/nt-2026-005-cte-simples-nacional/)
+
+## [15.1.0.18]
 
 **Novidades**
 * [ODSML-36053](http://odoo.tecnospeed.local/odoo/project/40/tasks/36053) - Compatibilizando o componente CTe com a NT [2026.004 v1.00](https://blog.tecnospeed.com.br/nt-rtc-2026-004-cte/).
@@ -338,6 +348,7 @@ LEIAME VS 12.1.60.5224
 
 **Correções**
   DC-1154 - Alterar funções que estavam sem retorno padrão.
+
 
 
 
