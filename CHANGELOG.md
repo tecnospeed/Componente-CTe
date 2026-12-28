@@ -1,4 +1,15 @@
-﻿## [15.1.0.27]
+﻿## [15.1.0.29]
+
+**Novidades**
+
+* [ODSML-37487](http://odoo.tecnospeed.local/odoo/project/40/tasks/37487) - Compatibilizando o componente CTe com a NT [2026.005](https://blog.tecnospeed.com.br/nt-2026-005-cte-simples-nacional/)
+
+**Correções**
+
+* [ODSML-38040](http://odoo.tecnospeed.local/odoo/project/40/tasks/38040) - Corrigido o nome do modo de contingência offline da propriedade ModoOperacao: de moNFCECOX para moCTECOX (OCX) e de moNFCECO para moCTECO (Delphi). O comportamento e o valor do modo continuam os mesmos. Quem usa o nome antigo no código precisa trocar para o novo ao atualizar.
+* [ODSML-33534](http://odoo.tecnospeed.local/odoo/project/40/tasks/33534) - Corrigida a impressão do DACTE do CT-e Simplificado: agora exibe apenas Emitente e Tomador, o nome do emitente não sobrepõe mais o CNPJ/IE no cabeçalho, e o modelo Paisagem passou a mostrar corretamente o município de início da prestação.
+
+## [15.1.0.27]
 
 **[BETA]**
 
@@ -348,6 +359,7 @@ LEIAME VS 12.1.60.5224
 
 **Correções**
   DC-1154 - Alterar funções que estavam sem retorno padrão.
+
 
 
 
